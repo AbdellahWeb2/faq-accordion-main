@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap');
+
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    font-family: "Work Sans", sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: hsl(275, 100%, 97%);
+    background-image: url("images/background-pattern-desktop.svg");
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: 100% auto;
+
+}
+
+
+.faq-container {
+    max-width: 600px;
+    width: 100%;
+    background-color: hsl(0, 100%, 100%);
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    margin-top: 50px;
+}
+
+
+.faq-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 32px;
+}
+
+.faq-title img {
+    width: 35px;
+}
+.faq-title h1 {
+    color: hsl(292, 42%, 14%);
+    font-size: 45px;
+    font-weight: 700;
+}
+
+
+.faq-item h3 {
+    color: hsl(292, 42%, 14%);
+    font-size: 17px;
+}
+
+
+.faq-item h3:hover {
+    cursor: pointer;
+    color: hsl(291, 67%, 50%);
+}
+
+.faq-question {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 30px;
+
+}
+
+.faq-question img {
+    width: 25px;
+}
+
+
+.faq-item p {
+    color: hsl(292, 16%, 49%);
+    font-size: 15px;
+    line-height: 1.5;
+    font-weight: 500;
+    margin-bottom: 20px;
+    display: none;
+}
+
+.faq-item {
+    border-bottom: 1px solid hsl(275, 100%, 97%);
+    padding: 10px 0;
+}
+
+
+
+
+@media (max-width: 600px) {
+    body {
+        background-image: url("images/background-pattern-mobile.svg");
+
+    }
+
+    .faq-container {
+        width: calc(100% - 50px);
+        box-sizing: border-box;
+        padding: 25px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-bottom: 50px;
+    }
+
+    .faq-title img {
+    width: 28px;
+}
+.faq-title h1 {
+    color: hsl(292, 42%, 14%);
+    font-size: 35px;
+    font-weight: 700;
+}
+
+.faq-item h3 {
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+
+.faq-question img {
+    width: 30px;
+    margin-left: 15px;
+}
+
+
+}
+
+
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    body {
+        background-size: auto 300px;
+        background-position: top center;
+    }
+
+ .faq-container {
+    margin-bottom: 100px;
+ }
+
+ .faq-item h3 {
+    font-size: 23px;
+    line-height: 1.5;
+}
+
+
+.faq-question img {
+    width: 38px;
+}
+
+
+.faq-item p {
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+}
